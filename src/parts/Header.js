@@ -35,7 +35,7 @@ export default function Header() {
     {
       name: 'SIWedora',
       logo: wedoraLogo,
-      href: 'https://situdio-wedding.vercel.app/',
+      // href: 'https://situdio-wedding.vercel.app/',
     },
     {
       name: 'SICak',
