@@ -17,6 +17,7 @@ import syntaraLogo from '../assets/images/Products/Syntara.png';
 import wedoraLogo from '../assets/images/Products/wedoraLogo.png';
 import sciLogo from '../assets/images/Products/sciLogo.png';
 import kasirinLogo from '../assets/images/Products/kasirin.png';
+import nexusLogo from '../assets/images/Products/nexusLogo.png';
 
 export default function Header() {
   const [isCollapse, setIsCollapse] = useState(false);
@@ -52,6 +53,11 @@ export default function Header() {
       logo: kasirinLogo,
       href: 'https://kasirinid.vercel.app/',
     },
+    {
+      name: 'SINxus',
+      logo: nexusLogo,
+      href: 'https://situdio-nexus.vercel.app/',
+    }
   ];
 
   return (
