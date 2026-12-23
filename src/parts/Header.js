@@ -54,7 +54,7 @@ export default function Header() {
       href: 'https://kasirinid.vercel.app/',
     },
     {
-      name: 'SINxus',
+      name: 'SInexus',
       logo: nexusLogo,
       href: 'https://situdio-nexus.vercel.app/',
     }
